@@ -4,7 +4,7 @@ Python과 Playwright를 사용한 Weverse 웹 자동화 테스트 프로젝트�
 
 ## 설치 방법
 
-1. Python 가상환경 생성 및 활성화 (선택사항)
+1. Python 가상환경 생성 및 활성화
 ```bash
 python3 -m venv venv
 source venv/bin/activate  # Mac/Linux
